@@ -8,53 +8,60 @@
     <meta name="description" content="This page could not be found on the Makerspace site.">
     <meta name="robots" content="noindex, follow">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="app/styles/style.css">
+    <link rel="stylesheet" href="/app/styles/style.css">
     <script defer src="https://analytics.moonlight.ng/script.js" data-website-id="1f7777fa-5dee-49d7-931b-46d28702bf81"></script>
 </head>
 
-<body>
+<body class="making-booking-page">
     <noscript>
         <style>
-            body {
-                opacity: 1
-            }
+            body { opacity: 1 }
         </style>
     </noscript>
 
-    <!-- Peripheral Navigation -->
-    <div id="navigation-placeholder"></div>
-
-    <main class="page-content">
-        <section class="viewport-section section-beige">
-            <header style="text-align: center; max-width: 800px; margin: 0 auto;">
-                <h1 style="font-size: var(--base-size); margin-bottom: 0.5rem; line-height: 1;">404</h1>
-                <p style="text-transform: uppercase; letter-spacing: 0.1em; font-size: var(--base-size);">
-                    Page Not Found
-                </p>
-            </header>
-            <div class="prose" style="max-width: 600px; margin: 2rem auto; text-align: center;">
-                <p>The page you are looking for does not exist or has been moved.</p>
+    <header class="making-header">
+        <a class="making-wordmark" href="/">Makerspace</a>
+        <nav class="making-header-links" aria-label="Primary navigation">
+            <a href="/">Home</a>
+            <a href="https://paystack.shop/1616makerspace">Workshops</a>
+            <a href="/contact/">Contact</a>
+        </nav>
+        <button class="making-menu-toggle" type="button" aria-expanded="false" aria-controls="making-mobile-menu">
+            <span data-making-menu-label>Menu</span>
+            <span class="making-menu-mark" aria-hidden="true"></span>
+        </button>
+        <div class="making-mobile-menu" id="making-mobile-menu" aria-hidden="true">
+            <nav class="making-mobile-menu-links" aria-label="Mobile navigation">
+                <a href="/"><span>01</span>Home</a>
+                <a href="/#capabilities"><span>02</span>Capabilities</a>
+                <a href="https://paystack.shop/1616makerspace"><span>03</span>Workshops</a>
+                <a href="/contact/"><span>04</span>Contact</a>
+                <a href="/#use-space"><span>05</span>Use the space</a>
+            </nav>
+            <div class="making-mobile-menu-footer">
+                <p>30 Ajasa Street, Lagos Island</p>
             </div>
-            <a href="/" class="btn-continue">Back to Home</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="payment-result" aria-labelledby="not-found-heading">
+            <h1 class="making-introduction-title" id="not-found-heading">Page not found</h1>
+            <div class="payment-result-copy">
+                <p class="payment-result-message">The page you are looking for does not exist or has been moved.</p>
+                <div class="payment-result-actions"><a href="/">Back to home</a></div>
+            </div>
         </section>
     </main>
 
-    <div id="footer-placeholder"></div>
-    <script src="app/scripts/navigation.js"></script>
-    <script>
-        // Load navigation component
-        fetch('app/components/navigation.html')
-            .then(response => response.text())
-            .then(html => {
-                document.getElementById('navigation-placeholder').innerHTML = html;
-                // Re-initialize navigation after component loads
-                if (window.initNavigation) {
-                    window.initNavigation();
-                }
-            });
-    </script>
-    <script src="app/scripts/footer.js"></script>
-    <script src="app/scripts/page-transitions.js"></script>
+    <footer class="making-footer">
+        <p class="making-footer-meta">&copy; 2026</p>
+        <a class="making-footer-logo" href="https://16by16.co" target="_blank" rel="noopener noreferrer" aria-label="16/16">
+            <img src="/images/shared/logos/16-16.webp" alt="16/16" width="50" height="50">
+        </a>
+    </footer>
+    <script src="/app/scripts/page-transitions.js"></script>
+    <script src="/app/scripts/making-navigation.js"></script>
 </body>
 
 </html>
