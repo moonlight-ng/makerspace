@@ -1,7 +1,7 @@
 {
   "name": "makerspace",
   "version": "1.0.0",
-  "description": "Vite site and Vercel functions for Makerspace, a shared workshop at 30 Ajasa Street, Lagos Island.",
+  "description": "Static Vite site for Makerspace, a shared workshop at 30 Ajasa Street, Lagos Island.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -24,8 +24,5 @@
   "devDependencies": {
     "vite": "^6.4.1",
     "vite-plugin-static-copy": "^3.2.0"
-  },
-  "dependencies": {
-    "@supabase/supabase-js": "^2.112.2"
   }
 }
